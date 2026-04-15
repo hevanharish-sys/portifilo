@@ -1,0 +1,23 @@
+@import './fonts.css';
+@import './tailwind.css';
+@import './theme.css';
+@keyframes gradientMove {
+  0% { transform: translate(0px, 0px); }
+  50% { transform: translate(40px, -40px); }
+  100% { transform: translate(0px, 0px); }
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  font-family: 'Inter', sans-serif;
+  scroll-behavior: smooth;
+}
+
+
+
+.animate-gradientMove {
+  animation: gradientMove 15s ease-in-out infinite;
+}
+
+
